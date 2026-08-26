@@ -1,0 +1,1 @@
+javascript:(function(){const isEditable=document.body.contentEditable==='true';document.body.contentEditable=isEditable?%27false%27:%27true%27;document.designMode=isEditable?%27off%27:%27on%27;alert(%27Text editing %27+(!isEditable?%27ENABLED%27:%27DISABLED%27));})();
